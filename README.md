@@ -27,3 +27,8 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+I choose a Jupyter notebook for quick, interactive exploration (especially data analysis) where you want to run cells and see results immediately.
+
+I choose a script (.py) for structured, reusable code that runs start-to-finish, is easier to automate/test, and works better with Git.
