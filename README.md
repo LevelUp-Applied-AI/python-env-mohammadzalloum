@@ -29,6 +29,6 @@ python -m pip install -r requirements-prework.txt
 4. Submit the PR URL in TalentLMS
 
 ## When to use each
-You choose a Jupyter notebook for quick, interactive exploration (especially data analysis) where you want to run cells and see results immediately.
+I choose a Jupyter notebook for quick, interactive exploration (especially data analysis) where you want to run cells and see results immediately.
 
-You choose a script .py for structured, reusable code that runs start-to-finish, is easier to automate/test, and works better with Git.
+I choose a script (.py) for structured, reusable code that runs start-to-finish, is easier to automate/test, and works better with Git.
